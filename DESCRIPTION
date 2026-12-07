@@ -1,22 +1,22 @@
 Package: cricreadR
 Title: Access pre-scraped Ball by Ball data from ESPN Cricinfo
-Version: 1.3.0
+Version: 2.0.0
 Authors@R: 
     person("Tim", "Albiston", , "talbtree@gmail.com", role = c("aut", "cre"),
            comment = c(ORCID = "YOUR-ORCID-ID"))
 Description: A package of functions to read in cricket ball by ball, and
-    player statistics. If competitions are unavailable, functions are able
-    to scrape ball by ball data from ESPN cricinfo, apply Impact and Win
-    Probability models to the data, and summarise by game or competition.
+    player statistics. 
 License: MIT + file LICENSE
 URL: https://github.com/albtree/cricreadR
 BugReports: https://github.com/albtree/cricreadR/issues
 Depends: 
-    R (>= 4.3.3),
-    tidyverse
+    R (>= 4.3.3)
 Imports:
-    xgboost
+    dplyr,
+    glue,
+    magrittr,
+    tidyr
 Encoding: UTF-8
 LazyData: true
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.1
+Config/roxygen2/version: 8.1.1
