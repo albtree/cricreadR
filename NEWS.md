@@ -1,4 +1,6 @@
 # cricreadR 2.0.0
+Removed `cric_t20_series_scrape()`, `cric_apply_models()`, `cric_t20_summarise_comp()` and `cric_t20_summarise_games()`. 
+Removed Win Probability and Expected Run model calculations - Impact metrics remain. Reduced size of package by removing all models from the package.
 
 # cricreadR 1.3.0
 Added bat and bowl handedness and style to `load_bbb_data()` and `cric_t20_series_scrape()` 
