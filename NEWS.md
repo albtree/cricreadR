@@ -1,3 +1,5 @@
+# cricreadR 2.0.0
+
 # cricreadR 1.3.0
 Added bat and bowl handedness and style to `load_bbb_data()` and `cric_t20_series_scrape()` 
 
